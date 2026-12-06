@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Little Surprise For You ♡</title>
+  <meta name="theme-color" content="#fde4ec">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-pressed="false" aria-label="Play music" title="Play music">
+    <span class="music-btn__icon" aria-hidden="true">♪</span>
+  </button>
+
+  <!-- PAGE 1 · WELCOME -->
+  <main class="page welcome is-active" id="pageWelcome">
+    <span class="star s1" aria-hidden="true">✦</span>
+    <span class="star s2" aria-hidden="true">✧</span>
+    <span class="star s3" aria-hidden="true">✦</span>
+    <span class="star s4" aria-hidden="true">✧</span>
+    <span class="star s5" aria-hidden="true">✦</span>
+
+    <div class="welcome__inner">
+      <div class="gift" id="gift" aria-hidden="true">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="100" cy="190" rx="70" ry="7" fill="#e7c9d6" opacity=".55"/>
+          <path class="gift__peek" d="M100 108c-12-14-30-4-22 10 5 9 22 17 22 17s17-8 22-17c8-14-10-24-22-10z" fill="#f28fb0"/>
+          <rect x="30" y="98" width="140" height="88" rx="12" fill="#f8b7cc"/>
+          <rect x="30" y="98" width="140" height="14" fill="#f29bb7" opacity=".55"/>
+          <rect x="91" y="98" width="18" height="88" fill="#cdbdf0"/>
+          <g class="gift__lid">
+            <rect x="20" y="72" width="160" height="30" rx="10" fill="#fbcfdd"/>
+            <rect x="91" y="72" width="18" height="30" fill="#b8a4e8"/>
+            <ellipse cx="78" cy="60" rx="24" ry="14" transform="rotate(-24 78 60)" fill="#cdbdf0"/>
+            <ellipse cx="122" cy="60" rx="24" ry="14" transform="rotate(24 122 60)" fill="#cdbdf0"/>
+            <circle cx="100" cy="68" r="9" fill="#b8a4e8"/>
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="welcome__title">Welcome Honey <span class="heart">♡</span></h1>
+      <p class="welcome__sub">Someone special has a little surprise for you...</p>
+      <button class="btn" id="openBtn" type="button">Open Your Surprise ♡</button>
+    </div>
+  </main>
+
+  <!-- PAGE 2 · LETTER -->
+  <main class="page letter-page" id="pageLetter" aria-hidden="true">
+    <button class="btn btn--small back-btn" id="backBtn" type="button">♡ Back</button>
+
+    <article class="letter" id="letter">
+      <span class="deco d1" aria-hidden="true">✿</span>
+      <span class="deco d2" aria-hidden="true">✦</span>
+      <span class="deco d3" aria-hidden="true">♡</span>
+      <span class="deco d4" aria-hidden="true">✧</span>
+      <span class="deco d5" aria-hidden="true">❀</span>
+      <span class="deco d6" aria-hidden="true">♡</span>
+
+      <header class="letter__head">
+        <h2 id="letterTitle" tabindex="-1">Happy Birthday, My Love <span class="heart">♡</span></h2>
+        <div class="divider" aria-hidden="true">✿ &nbsp;♡&nbsp; ✿</div>
+      </header>
+
+      <div class="letter__body">
+        <p>Happy birthday, my love, my everything.</p>
+
+        <p>I wish you nothing but success, happiness, and all the beautiful things life has to offer. I hope life will be gentle with you, that it will treat you kindly, and that it will give us the chance to grow together, overcome every obstacle, and face whatever challenges come our way, hand in hand.</p>
+
+        <p>I know we've been arguing quite a lot lately, and I know there's still so much we both need to learn from our mistakes. But one thing I want you to always remember is that I never want you to feel alone, especially when things get difficult between us. Even when you're mad at me, upset, or disappointed, I still want to be by your side. Sometimes, I genuinely don't know what to do or how to handle certain situations, but I'm willing to learn, understand you better, and work through every problem together. I don't expect us to be perfect, I just want us to keep choosing each other and never stop trying.</p>
+
+        <p>You've given me a kind of love and care that I've never experienced before. You've made me feel loved in ways I can't even fully explain, and I wish I could give you back even a little of everything you ve given me. I want to make you feel as appreciated, loved, and cared for as you make me feel, because you truly mean so much to me.</p>
+
+        <p>And if there's one thing I'm certain about, it's that I want a future with you. I want to share life's little moments with you, celebrate our achievements, support each other's dreams, build our careers, create a home, and eventually marry you. I want to grow alongside you, not just through the easy days but through the difficult ones too. I want us to look back one day and realize that everything we've overcome has made our relation even stronger.</p>
+
+        <p>Happy birthday once again, darling. I hope this new part of your life brings you everything your heart wishes for and so much more. Never doubt how much you mean to me or how much I care about you. I'm here, I'm choosing you, and I genuinely look forward to everything we still have ahead of us.</p>
+
+        <p>I love you so, so much, my wifeyyy.</p>
+      </div>
+
+      <footer class="letter__foot">
+        <p class="with-love">With Love ♡</p>
+        <p class="sign">Forever your sweet boy,<br>Adam.</p>
+        <div class="cake-cta">
+          <button class="btn" id="cakeBtn" type="button">One more surprise ♡</button>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <!-- PAGE 3 · BIRTHDAY CAKE -->
+  <main class="page cake-page" id="pageCake" aria-hidden="true">
+    <button class="btn btn--small back-btn" id="cakeBackBtn" type="button">♡ Back</button>
+
+    <div class="cake-page__inner">
+      <h2 class="cake-page__title">Make a wish <span class="heart">♡</span></h2>
+
+      <div class="cake" id="cake" aria-hidden="true">
+        <div class="cake__glow"></div>
+        <svg viewBox="0 0 260 250" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="130" cy="232" rx="120" ry="12" fill="#fff" stroke="#e4dbf7" stroke-width="3"/>
+          <!-- bottom tier -->
+          <rect x="24" y="158" width="212" height="68" rx="14" fill="#f8b7cc"/>
+          <rect x="24" y="158" width="212" height="18" rx="9" fill="#fff"/>
+          <g fill="#fff">
+            <rect x="44" y="168" width="14" height="22" rx="7"/><rect x="92" y="168" width="14" height="16" rx="7"/>
+            <rect x="148" y="168" width="14" height="24" rx="7"/><rect x="200" y="168" width="14" height="17" rx="7"/>
+          </g>
+          <g fill="#f28fb0"><circle cx="52" cy="208" r="4"/><circle cx="96" cy="212" r="4"/><circle cx="130" cy="206" r="4"/><circle cx="168" cy="212" r="4"/><circle cx="208" cy="207" r="4"/></g>
+          <!-- middle tier -->
+          <rect x="52" y="106" width="156" height="58" rx="12" fill="#e4dbf7"/>
+          <rect x="52" y="106" width="156" height="16" rx="8" fill="#fff"/>
+          <g fill="#fff">
+            <rect x="68" y="116" width="12" height="18" rx="6"/><rect x="118" y="116" width="12" height="24" rx="6"/><rect x="176" y="116" width="12" height="16" rx="6"/>
+          </g>
+          <g fill="#b8a4e8"><circle cx="90" cy="150" r="4"/><circle cx="130" cy="152" r="4"/><circle cx="170" cy="150" r="4"/></g>
+          <!-- candles -->
+          <g class="candle" transform="translate(98 0)">
+            <rect x="-5" y="72" width="10" height="36" rx="3" fill="#f4a6c0"/><rect x="-5" y="82" width="10" height="4" fill="#fff" opacity=".7"/><rect x="-5" y="94" width="10" height="4" fill="#fff" opacity=".7"/>
+            <rect x="-1" y="64" width="2" height="9" fill="#8a6a78"/>
+            <g class="flame-wrap" transform="translate(0 66)"><g class="flame"><path d="M0-24C10-11 9 0 0 5-9 0-10-11 0-24z" fill="#ffc94d"/><path d="M0-12C5-6 4-1 0 2-4-1-5-6 0-12z" fill="#fff4b8"/></g></g>
+            <circle class="smoke" cx="0" cy="62" r="5"/>
+          </g>
+          <g class="candle" transform="translate(130 0)">
+            <rect x="-5" y="66" width="10" height="42" rx="3" fill="#cdbdf0"/><rect x="-5" y="78" width="10" height="4" fill="#fff" opacity=".7"/><rect x="-5" y="92" width="10" height="4" fill="#fff" opacity=".7"/>
+            <rect x="-1" y="58" width="2" height="9" fill="#8a6a78"/>
+            <g class="flame-wrap" transform="translate(0 60)"><g class="flame f2"><path d="M0-24C10-11 9 0 0 5-9 0-10-11 0-24z" fill="#ffc94d"/><path d="M0-12C5-6 4-1 0 2-4-1-5-6 0-12z" fill="#fff4b8"/></g></g>
+            <circle class="smoke s2" cx="0" cy="56" r="5"/>
+          </g>
+          <g class="candle" transform="translate(162 0)">
+            <rect x="-5" y="72" width="10" height="36" rx="3" fill="#f4a6c0"/><rect x="-5" y="82" width="10" height="4" fill="#fff" opacity=".7"/><rect x="-5" y="94" width="10" height="4" fill="#fff" opacity=".7"/>
+            <rect x="-1" y="64" width="2" height="9" fill="#8a6a78"/>
+            <g class="flame-wrap" transform="translate(0 66)"><g class="flame f3"><path d="M0-24C10-11 9 0 0 5-9 0-10-11 0-24z" fill="#ffc94d"/><path d="M0-12C5-6 4-1 0 2-4-1-5-6 0-12z" fill="#fff4b8"/></g></g>
+            <circle class="smoke s3" cx="0" cy="62" r="5"/>
+          </g>
+        </svg>
+      </div>
+
+      <p class="love-msg" id="loveMsg" aria-live="polite">I Love You Wifey <span class="heart">♡</span></p>
+      <button class="btn" id="blowBtn" type="button">Blow</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
